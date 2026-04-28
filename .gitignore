@@ -1,0 +1,5 @@
+EuroSAT_RGB/
+venv/
+checkpoints/
+__pycache__/
+*.png
